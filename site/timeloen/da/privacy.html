@@ -23,13 +23,14 @@
   <p>Hourlock udgives af Kristoffer Bjerregaard Bundgaard og er udviklet af Matteo. Vi to er <strong>fælles dataansvarlige</strong> for de oplysninger, appen behandler (GDPR artikel 26).</p>
   <p>Sådan har vi fordelt ansvaret: Matteo, som har bygget appen, sørger for det tekniske, fx databasen og udlevering og sletning af data. Kristoffer udgiver appen på App Store, og hans mail er vores fælles kontaktadresse. Du kan henvende dig til os begge om dine rettigheder, og den af os, der får din henvendelse, sørger for, at du får svar til tiden.</p>
   <p><strong>Kort fortalt:</strong> Vi gemmer din konto og dine arbejdsoplysninger på en server, så du kan få dem frem igen på en ny telefon. Vi bruger dem kun til at få appen til at virke. Der er ingen reklamer, ingen sporing og ingen analyseværktøjer i appen, og vi sælger ikke dine oplysninger.</p>
-  <p class="small">Sidst opdateret: 17. december 2026</p>
+  <p class="small">Sidst opdateret: 30. december 2026</p>
 
   <h2>Hvad appen gemmer</h2>
   <ul>
     <li><strong>Din konto:</strong> du logger ind med Apple eller Google. Vi modtager en e-mailadresse (hos Apple kan det være en skjult adresse, hvis du vælger "Skjul min e-mail") og et bruger-id fra dem. Vi får aldrig din adgangskode til Apple eller Google, og appen har ingen egen adgangskode. Du kan forbinde både Apple og Google til den samme profil.</li>
     <li><strong>Dine indstillinger:</strong> sprog, land og valuta.</li>
-    <li><strong>Dine jobs:</strong> navn og farve, timesatser, regler for lønperiode og udbetaling, skatteprocent og fradrag, tillæg og egne fradrag.</li>
+    <li><strong>Dine jobs:</strong> navn og farve, timesatser, regler for lønperiode og udbetaling, skatteprocent, fradrag og frikort, ny timeløn eller nyt skattekort fra en dato, tillæg og egne fradrag. Spørger appen, om du er under 18, gemmes svaret kun som, om du betaler AM-bidrag. Vi gemmer ikke din alder.</li>
+    <li><strong>Årets grænser (valgfri):</strong> grænsen for dit frikort, din SU eller din egen grænse, og den løn uden for appen, du selv skriver ind.</li>
     <li><strong>Dine vagter:</strong> dato, start- og sluttid, pause og en valgfri note, samt genveje til faste vagter.</li>
     <li><strong>Lønsedler:</strong> de beløb og timer, du selv taster ind fra en lønseddel, og en valgfri note. Appen gemmer ikke billeder eller filer af din lønseddel.</li>
     <li><strong>Tal (valgfri):</strong> hvis du trykker på Tal i "Sig en vagt" og giver tilladelse, bruger appen Apples talegenkendelse på din iPhone. Lyden behandles af Apple efter Apples regler (afhængigt af sprog og indstillinger kan den blive sendt til Apples servere). Vi modtager og gemmer ikke lyden, kun den tekst du får tilbage og selv vælger at gemme som en vagt. Du kan altid skrive teksten i stedet.</li>
@@ -38,24 +39,37 @@
   <p>Vi beder ikke om dit navn, din adresse, dit cpr-nummer eller dit kontonummer, og du skal ikke skrive dem i noter eller jobnavne.</p>
   <p>På din telefon gemmes desuden din indloggning (så du ikke skal logge ind hver gang), dit valgte sprog og en kopi af dine sidst hentede data, så du kan se dem uden internet. Vagter, du logger uden internet, ligger på telefonen, til de kan sendes. Kopien slettes, når du logger ud eller sletter din konto.</p>
 
+  <h2>Funktioner på din telefon</h2>
+  <p>De her funktioner findes fra version 1.1.0. De arbejder på din telefon, og vi modtager ikke noget fra dem.</p>
+  <ul>
+    <li><strong>Påmindelser (valgfri):</strong> slår du dem til, viser din iPhone selv en besked efter en fast vagt eller før løn. Beskeden kan vise jobnavn, tidspunkt og beløb, også på låseskærmen. Beløb skjules, hvis du låser appen med Face ID.</li>
+    <li><strong>Kalender (valgfri):</strong> slår du det til, laver appen sin egen kalender, "Hourlock", og lægger jobnavn, tidspunkt og note for dine vagter i den. Appen læser ikke dine andre aftaler. Bruger din iPhone iCloud eller en anden konto til kalenderen, gemmes vagterne også dér efter den tjenestes regler. Kalenderen slettes, når du slår det fra eller logger ud.</li>
+    <li><strong>Face ID (valgfri):</strong> du kan låse appen med Face ID, Touch ID eller telefonens kode. Det er din iPhone, der genkender dig. Appen får kun at vide, om det lykkedes, og ser aldrig dit ansigt, dit fingeraftryk eller din kode.</li>
+    <li><strong>Widget (valgfri, kommer i en senere version):</strong> widgetten viser din næste vagt og næste løn. Oplysningerne ligger på telefonen.</li>
+    <li><strong>Timeseddel og tabel:</strong> laves på telefonen. Du vælger selv, hvem du deler filen med, og appens egen kopi slettes bagefter.</li>
+    <li><strong>Kopiér besked:</strong> passer lønsedlen ikke, kan du kopiere en besked til din chef. Appen læser aldrig det, du har kopieret andre steder.</li>
+    <li><strong>Stjerner i App Store:</strong> appen kan bede din iPhone vise Apples eget vindue til stjerner. Vi får ikke at vide, om du svarede, eller hvad du svarede.</li>
+  </ul>
+
   <h2>Hvad oplysningerne bruges til</h2>
   <p>Til at vise dine vagter, regne et estimat af din løn og dine fradrag, vise næste udbetaling og sammenligne med din lønseddel. Retsgrundlaget er, at det er nødvendigt for at levere appen til dig (GDPR artikel 6, stk. 1, litra b).</p>
 
   <h2>Konti og serverdata</h2>
   <p>Dine oplysninger opbevares hos Supabase (databaseudbyder og login-tjeneste), som er vores databehandler efter en databehandleraftale. Adgangen er låst til din konto, så andre brugere ikke kan se dine data. Login sker via Apple eller Google. Din login kan også bruges i andre apps fra MJAMMY, men de apps kan ikke se dine oplysninger i Hourlock, medmindre du selv har givet tilladelse til det i appen.</p>
   <p><strong>Opdateringer af appen:</strong> når appen starter, spørger den Expo (EAS Update), om der er en ny udgave af appens kode, og henter den i så fald. Forespørgslen indeholder ingen af dine oplysninger fra appen, kun telefonens styresystem, appens version og et tilfældigt nummer for installationen. Som ved al trafik på internettet ser Expo også telefonens IP-adresse. Expo er vores databehandler til det formål.</p>
+  <p><strong>Fejlrapporter:</strong> går noget galt, så appen viser en fejl eller lukker, sender den fra version 1.1.0 en rapport til vores egen database hos Supabase, så vi kan rette fejlen. Rapporten indeholder appens version, iOS-versionen, hvilken side i appen det skete på, fejlens tekst og stedet i koden. Tal, mailadresser, links og tekst i anførselstegn fjernes på telefonen, før rapporten sendes. Du skal være logget ind, for at den kan sendes, men den gemmes uden dit bruger-id. Rapporter, der er ældre end 90 dage, slettes, næste gang der kommer en ny. Retsgrundlaget er vores legitime interesse i, at appen virker (GDPR artikel 6, stk. 1, litra f).</p>
 
   <h2>Reklamer og sporing</h2>
   <p>Appen har ingen reklamer, ingen analyse- eller sporingsværktøjer og ingen tredjepartsværktøjer til fejlrapportering. Vi sporer ikke, hvad du gør i appen.</p>
 
   <h2>Køb og notifikationer</h2>
-  <p>Appen har ingen køb i appen og sender ingen notifikationer.</p>
+  <p>Appen har ingen køb i appen. Den viser kun de påmindelser, du selv slår til, og du kan slå dem fra igen i appen eller i iPhones indstillinger.</p>
 
   <h2>Dine rettigheder, eksport og sletning</h2>
   <ul>
     <li><strong>Se og rette:</strong> alt, du har gemt, kan ses og rettes i appen.</li>
-    <li><strong>Eksportere:</strong> under Indstillinger kan du eksportere alle dine vagter som en CSV-fil, som du kan åbne i fx Excel eller Numbers.</li>
-    <li><strong>Slette:</strong> under Indstillinger vælger du "Slet min konto". Så slettes alle dine jobs, vagter, lønsedler og indstillinger med det samme. Bruger du også andre apps fra MJAMMY med samme login, slettes kun oplysningerne i Hourlock, og dit login bliver stående, så de andre apps ikke går i stykker. Du kan altid bede om at få hele dit login slettet ved at skrive til os.</li>
+    <li><strong>Eksportere:</strong> under Indstillinger kan du eksportere alle dine vagter som en CSV-fil, som du kan åbne i fx Excel eller Numbers. Fra version 1.1.0 kan du også lave en timeseddel som PDF.</li>
+    <li><strong>Slette:</strong> under Indstillinger vælger du "Slet min konto" (fra version 1.1.0 ligger den under "Din konto"). Så slettes alle dine jobs, vagter, lønsedler, grænser og indstillinger med det samme. Bruger du også andre apps fra MJAMMY med samme login, slettes kun oplysningerne i Hourlock, og dit login bliver stående, så de andre apps ikke går i stykker. Du kan altid bede om at få hele dit login slettet ved at skrive til os.</li>
     <li><strong>Øvrige rettigheder:</strong> du kan bede om indsigt, rettelse, sletning, begrænsning eller udlevering af dine oplysninger og gøre indsigelse. Skriv til <a href="mailto:kristoffer@bundgaards.net">kristoffer@bundgaards.net</a>. Du kan også klage til Datatilsynet (<a href="https://www.datatilsynet.dk">datatilsynet.dk</a>).</li>
   </ul>
   <p>Vi opbevarer dine oplysninger, så længe du har en konto. Sletter du kontoen, fjernes oplysningerne fra databasen.</p>
